@@ -1,7 +1,5 @@
 # Sentinel-XDR
 
-Had l-fichier maktoub b Darija bach l-binôme yfhhem chno tdar f had l-projet, étape b étape, bla ma yqra l-code kamel.
-
 L-projet smitou **Sentinel-XDR**. L-hadaf howa program kayqra tableau dyal trafic réseau, w kaygoul l kol ligne: hadchi **Normal**, wla smiya dyal l-attaque.
 
 L-tableau officiel smitou **UNSW-NB15**. Kol ligne hiya fiche dyal wahed l-flux (connexion mlakhsa f arqam): chhal d-durée, chhal d-paquets, protocole, etc. Machi vidéo dyal réseau.
