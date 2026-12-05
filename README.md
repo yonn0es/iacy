@@ -235,7 +235,7 @@ Feuille de route dyal l-projet fih 9 semaines. Derna 4:
 | Étape | Chno | Statut |
 |---|---|---|
 | 1 | Khtiyar dyal families | kamla |
-| 2 | Audit w t-nettiya dyal données | kamla |
+| 2 | Audit w nettoyage dyal données | kamla |
 | 3 | Baseline: régression logistique | kamla |
 | 4 | Forêt d'arbres + forêt d'isolation | kamla |
 | 5 | Model deep learning sghir (MLP wla CNN-1D) | mazal |
