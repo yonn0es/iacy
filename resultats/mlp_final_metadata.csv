@@ -1,0 +1,2 @@
+meilleure_epoch,temps_entrainement_s,temps_prediction_test_s,accuracy_binaire_test,parametres
+20,36.03453950000403,0.15416630000981968,0.7879880326315203,35366

@@ -1,0 +1,3 @@
+modele,methode,fichier
+random_forest,isotonic,modeles\random_forest_calibration_finale.joblib
+mlp,isotonic,modeles\mlp_calibration_finale.joblib

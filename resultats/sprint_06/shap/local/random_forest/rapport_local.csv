@@ -1,0 +1,6 @@
+situation,statut,indice,classe_reelle,classe_predite,confiance,valeur_base,reconstruction,erreur_reconstruction
+vrai_negatif,explique,0.0,Normal,Normal,0.9378556913335612,0.45341801126801023,0.9378557163520754,2.5018514260288782e-08
+vrai_positif,explique,2.0,Exploits,Exploits,0.3710087735867472,0.12077732142434827,0.37100878252079506,8.934047834863179e-09
+faux_positif,explique,15.0,Normal,Fuzzers,0.665621456333128,0.22028254658054128,0.6656214674914986,1.115837067189318e-08
+faux_negatif,absent,,,,,,,
+confusion_multiclasse,explique,12.0,Reconnaissance,DoS,0.5108364127400478,0.06641579980209149,0.510586422128735,0.0002499906113128114

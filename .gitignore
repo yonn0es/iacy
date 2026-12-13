@@ -1,5 +1,28 @@
+# Python
 __pycache__/
 *.pyc
+*.pyo
+
+# Environnement virtuel
 .venv/
 venv/
 .env
+
+# Sauvegardes
+*_backup.py
+*.bak
+
+# Caches et fichiers temporaires
+.pytest_cache/
+*.tmp
+*.log
+
+# Configuration locale sensible
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
